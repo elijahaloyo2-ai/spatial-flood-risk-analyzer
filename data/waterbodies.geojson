@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.44,
+            -0.945
+          ],
+          [
+            34.455,
+            -0.955
+          ],
+          [
+            34.47,
+            -0.965
+          ],
+          [
+            34.485,
+            -0.975
+          ]
+        ]
+      },
+      "properties": {
+        "water_id": "RIV-01",
+        "name": "Lower Basin River"
+      }
+    }
+  ]
+}
