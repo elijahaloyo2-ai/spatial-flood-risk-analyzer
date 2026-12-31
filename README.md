@@ -1,4 +1,4 @@
-[System Architecture](assets/architecture.png)
+![System Architecture](assets/architecture.png)
 
 # spatial-flood-risk-analyzer
 
