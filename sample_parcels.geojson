@@ -1,0 +1,725 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.442,
+              -0.946
+            ],
+            [
+              34.447,
+              -0.946
+            ],
+            [
+              34.447,
+              -0.95
+            ],
+            [
+              34.442,
+              -0.95
+            ],
+            [
+              34.442,
+              -0.946
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-201",
+        "elevation_m": 1135.4,
+        "slope_deg": 0.8,
+        "land_use": "Agricultural"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.45,
+              -0.946
+            ],
+            [
+              34.455000000000005,
+              -0.946
+            ],
+            [
+              34.455000000000005,
+              -0.95
+            ],
+            [
+              34.45,
+              -0.95
+            ],
+            [
+              34.45,
+              -0.946
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-202",
+        "elevation_m": 1140.3,
+        "slope_deg": 2.2,
+        "land_use": "Residential"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.458,
+              -0.946
+            ],
+            [
+              34.463,
+              -0.946
+            ],
+            [
+              34.463,
+              -0.95
+            ],
+            [
+              34.458,
+              -0.95
+            ],
+            [
+              34.458,
+              -0.946
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-203",
+        "elevation_m": 1145.2,
+        "slope_deg": 3.6,
+        "land_use": "Agricultural"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.466,
+              -0.946
+            ],
+            [
+              34.471000000000004,
+              -0.946
+            ],
+            [
+              34.471000000000004,
+              -0.95
+            ],
+            [
+              34.466,
+              -0.95
+            ],
+            [
+              34.466,
+              -0.946
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-204",
+        "elevation_m": 1150.1,
+        "slope_deg": 5.0,
+        "land_use": "Residential"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.474,
+              -0.946
+            ],
+            [
+              34.479,
+              -0.946
+            ],
+            [
+              34.479,
+              -0.95
+            ],
+            [
+              34.474,
+              -0.95
+            ],
+            [
+              34.474,
+              -0.946
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-205",
+        "elevation_m": 1155.0,
+        "slope_deg": 6.4,
+        "land_use": "Agricultural"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.442,
+              -0.952
+            ],
+            [
+              34.447,
+              -0.952
+            ],
+            [
+              34.447,
+              -0.956
+            ],
+            [
+              34.442,
+              -0.956
+            ],
+            [
+              34.442,
+              -0.952
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-206",
+        "elevation_m": 1141.9,
+        "slope_deg": 2.2,
+        "land_use": "Residential"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.45,
+              -0.952
+            ],
+            [
+              34.455000000000005,
+              -0.952
+            ],
+            [
+              34.455000000000005,
+              -0.956
+            ],
+            [
+              34.45,
+              -0.956
+            ],
+            [
+              34.45,
+              -0.952
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-207",
+        "elevation_m": 1137.8,
+        "slope_deg": 0.8,
+        "land_use": "Agricultural"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.458,
+              -0.952
+            ],
+            [
+              34.463,
+              -0.952
+            ],
+            [
+              34.463,
+              -0.956
+            ],
+            [
+              34.458,
+              -0.956
+            ],
+            [
+              34.458,
+              -0.952
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-208",
+        "elevation_m": 1142.7,
+        "slope_deg": 2.2,
+        "land_use": "Residential"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.466,
+              -0.952
+            ],
+            [
+              34.471000000000004,
+              -0.952
+            ],
+            [
+              34.471000000000004,
+              -0.956
+            ],
+            [
+              34.466,
+              -0.956
+            ],
+            [
+              34.466,
+              -0.952
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-209",
+        "elevation_m": 1147.6,
+        "slope_deg": 3.6,
+        "land_use": "Agricultural"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.474,
+              -0.952
+            ],
+            [
+              34.479,
+              -0.952
+            ],
+            [
+              34.479,
+              -0.956
+            ],
+            [
+              34.474,
+              -0.956
+            ],
+            [
+              34.474,
+              -0.952
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-210",
+        "elevation_m": 1152.5,
+        "slope_deg": 5.0,
+        "land_use": "Residential"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.442,
+              -0.958
+            ],
+            [
+              34.447,
+              -0.958
+            ],
+            [
+              34.447,
+              -0.962
+            ],
+            [
+              34.442,
+              -0.962
+            ],
+            [
+              34.442,
+              -0.958
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-211",
+        "elevation_m": 1148.4,
+        "slope_deg": 3.6,
+        "land_use": "Agricultural"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.45,
+              -0.958
+            ],
+            [
+              34.455000000000005,
+              -0.958
+            ],
+            [
+              34.455000000000005,
+              -0.962
+            ],
+            [
+              34.45,
+              -0.962
+            ],
+            [
+              34.45,
+              -0.958
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-212",
+        "elevation_m": 1144.3,
+        "slope_deg": 2.2,
+        "land_use": "Residential"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.458,
+              -0.958
+            ],
+            [
+              34.463,
+              -0.958
+            ],
+            [
+              34.463,
+              -0.962
+            ],
+            [
+              34.458,
+              -0.962
+            ],
+            [
+              34.458,
+              -0.958
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-213",
+        "elevation_m": 1140.2,
+        "slope_deg": 0.8,
+        "land_use": "Agricultural"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.466,
+              -0.958
+            ],
+            [
+              34.471000000000004,
+              -0.958
+            ],
+            [
+              34.471000000000004,
+              -0.962
+            ],
+            [
+              34.466,
+              -0.962
+            ],
+            [
+              34.466,
+              -0.958
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-214",
+        "elevation_m": 1145.1,
+        "slope_deg": 2.2,
+        "land_use": "Residential"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.474,
+              -0.958
+            ],
+            [
+              34.479,
+              -0.958
+            ],
+            [
+              34.479,
+              -0.962
+            ],
+            [
+              34.474,
+              -0.962
+            ],
+            [
+              34.474,
+              -0.958
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-215",
+        "elevation_m": 1150.0,
+        "slope_deg": 3.6,
+        "land_use": "Agricultural"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.442,
+              -0.964
+            ],
+            [
+              34.447,
+              -0.964
+            ],
+            [
+              34.447,
+              -0.968
+            ],
+            [
+              34.442,
+              -0.968
+            ],
+            [
+              34.442,
+              -0.964
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-216",
+        "elevation_m": 1154.9,
+        "slope_deg": 5.0,
+        "land_use": "Residential"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.45,
+              -0.964
+            ],
+            [
+              34.455000000000005,
+              -0.964
+            ],
+            [
+              34.455000000000005,
+              -0.968
+            ],
+            [
+              34.45,
+              -0.968
+            ],
+            [
+              34.45,
+              -0.964
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-217",
+        "elevation_m": 1150.8,
+        "slope_deg": 3.6,
+        "land_use": "Agricultural"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.458,
+              -0.964
+            ],
+            [
+              34.463,
+              -0.964
+            ],
+            [
+              34.463,
+              -0.968
+            ],
+            [
+              34.458,
+              -0.968
+            ],
+            [
+              34.458,
+              -0.964
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-218",
+        "elevation_m": 1146.7,
+        "slope_deg": 2.2,
+        "land_use": "Residential"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.466,
+              -0.964
+            ],
+            [
+              34.471000000000004,
+              -0.964
+            ],
+            [
+              34.471000000000004,
+              -0.968
+            ],
+            [
+              34.466,
+              -0.968
+            ],
+            [
+              34.466,
+              -0.964
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-219",
+        "elevation_m": 1142.6,
+        "slope_deg": 0.8,
+        "land_use": "Agricultural"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.474,
+              -0.964
+            ],
+            [
+              34.479,
+              -0.964
+            ],
+            [
+              34.479,
+              -0.968
+            ],
+            [
+              34.474,
+              -0.968
+            ],
+            [
+              34.474,
+              -0.964
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "FLD-220",
+        "elevation_m": 1147.5,
+        "slope_deg": 2.2,
+        "land_use": "Residential"
+      }
+    }
+  ]
+}
